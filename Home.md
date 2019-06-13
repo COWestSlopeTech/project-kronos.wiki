@@ -1,6 +1,6 @@
 ## Project setup
 
-* Environment setup
+* Backend environment setup
     * [[mac|Initial setup: mac]]
     * [[windows|Initial setup: windows]]
-* Project setup
+* [[Backend project setup]]
