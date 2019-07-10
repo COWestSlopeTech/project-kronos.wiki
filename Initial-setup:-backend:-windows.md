@@ -58,7 +58,7 @@ Pycharm is a free, Python, specific IDE (integrated development environment) tha
 
 You can download and install Pycharm Community Edition from [here](https://www.jetbrains.com/pycharm/download/#section=windows)
 
-We'll go into creating virtual environments in a different article.
+[[Creating a Virtual Environment in Pycharm (Windows)]]
 
 
 
