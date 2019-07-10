@@ -41,5 +41,9 @@ pyenv virtualenv 3.7.3 global-3.7.3
 # Create the project virtual environment
 pyenv virtualenv 3.7.3 kronos-3.7.3
 ```
+**NOTE** If you're on OSX Mojave 10.14 or later you may have an issue installing 3.7.3.  The error message you may get pertains to `zlib not available` try installing with this command:
+```sh
+CPPFLAGS="-I/usr/local/opt/zlib/include" pyenv install -v 3.7.3
+```
 
 Continue project setup, following [[Backend project setup]]
