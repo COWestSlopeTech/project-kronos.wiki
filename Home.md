@@ -1,2 +1,2 @@
 * [[Contributing]]
-* [[Product Orientation]]
+* [[Product]]
