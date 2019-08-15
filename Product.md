@@ -1,1 +1,1 @@
-[[Personas]]
+The product team is responsible for identifying community need and how the product UI and UX should evolve to best serve those needs.
