@@ -1,5 +1,5 @@
 ## Project setup
-
+* [[Contributing]]
 * [[Kronos project organization]]
 * Backend environment setup
     * [[mac|Initial setup: backend: mac]]
