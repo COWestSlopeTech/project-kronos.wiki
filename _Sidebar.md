@@ -7,4 +7,5 @@
       * [[Initial setup: backend: windows]]
     * [[Backend project setup]]
 * [[Product]]
+  * [[Community Partners]]
   * [[Personas]]
