@@ -1,5 +1,6 @@
 * [[Contributing]]
   * [[Tech Stack]]
+  * [[Deployment]]
   * [[Project Setup]]
     * Backend environment setup
       * [[Initial setup: backend: mac]]
