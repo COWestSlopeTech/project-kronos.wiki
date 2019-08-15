@@ -1,3 +1,3 @@
-Docs for people who want to contribute to the project.
+[[Kronos project organization]]
 
 
