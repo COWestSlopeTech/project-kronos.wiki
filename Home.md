@@ -1,1 +1,2 @@
-Welcome to the project-kronos wiki!
+* [[Contributing]]
+* [[Product Orientation]]
