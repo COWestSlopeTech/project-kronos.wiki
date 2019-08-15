@@ -1,4 +1,4 @@
-## [[Contributing]]
+[[Contributing]]
 
 ### Project setup
 * [[Kronos project organization]]
